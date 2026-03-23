@@ -1,0 +1,24 @@
+# Dependencies & external repos
+n8n-mcp/
+n8n-skills/
+node_modules/
+
+# Environment & secrets
+.env
+.mcp.json
+
+# Media files (too large for git)
+*.mp4
+*.MP4
+*.png
+*.PNG
+*.jpg
+*.JPG
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
